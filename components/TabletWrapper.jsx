@@ -34,7 +34,7 @@ const TabletWrapper = ({ children }) => {
               style={{ backgroundColor: "rgba(10, 10, 20, 0.7)" }}
             />
             <div className="relative h-full w-full">
-              <Lockscreen />
+              {/* <Lockscreen /> */}
               <StatusBar />
               {children}
               <GestureBackButton />
